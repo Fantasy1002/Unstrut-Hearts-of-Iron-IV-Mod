@@ -1,0 +1,17 @@
+state = {
+	id = 352
+	name = "STATE_352"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = HEL
+		add_core_of = HEL
+		victory_points = { 352 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = { 352 658 672 }
+}

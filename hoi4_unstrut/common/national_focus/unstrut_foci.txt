@@ -1,0 +1,132 @@
+focus_tree = {
+  id = wse_tree
+  country = { factor = 0 modifier = { add = 10 tag = WSE } }
+  default = no
+
+  focus = { id = WSE_runneburg icon = GFX_goal_unknown x = 2 y = 0 cost = 5
+    completion_reward = { add_stability = 0.05 add_political_power = 50 } }
+  focus = { id = WSE_stadtfest icon = GFX_goal_unknown x = 0 y = 1 cost = 3
+    prerequisite = { focus = WSE_runneburg }
+    relative_position_id = WSE_runneburg
+    completion_reward = { add_stability = 0.1 add_war_support = -0.05 } }
+  focus = { id = WSE_helbe icon = GFX_goal_unknown x = 2 y = 1 cost = 5
+    prerequisite = { focus = WSE_runneburg }
+    relative_position_id = WSE_runneburg
+    completion_reward = { add_political_power = 75 } }
+  focus = { id = WSE_ottenhausen_bitte icon = GFX_goal_unknown x = -1 y = 1 cost = 4
+    prerequisite = { focus = WSE_helbe }
+    mutually_exclusive = { focus = WSE_ottenhausen_ziehen }
+    relative_position_id = WSE_helbe
+    completion_reward = { OTT = { add_political_power = -50 } add_stability = 0.05 } }
+  focus = { id = WSE_ottenhausen_ziehen icon = GFX_goal_unknown x = 1 y = 1 cost = 2
+    prerequisite = { focus = WSE_helbe }
+    mutually_exclusive = { focus = WSE_ottenhausen_bitte }
+    relative_position_id = WSE_helbe
+    completion_reward = { add_political_power = 25 } }
+  focus = { id = WSE_thueringen_zurueck icon = GFX_goal_unknown x = 0 y = 2 cost = 10
+    prerequisite = { focus = WSE_stadtfest focus = WSE_helbe }
+    relative_position_id = WSE_runneburg
+    completion_reward = { add_war_support = 0.15 add_stability = 0.05 } }
+}
+
+focus_tree = {
+  id = kin_tree
+  country = { factor = 0 modifier = { add = 10 tag = KIN } }
+  default = no
+
+  focus = { id = KIN_wipper icon = GFX_goal_unknown x = 1 y = 0 cost = 4
+    completion_reward = { add_political_power = 50 } }
+  focus = { id = KIN_obst icon = GFX_goal_unknown x = 0 y = 1 cost = 5
+    prerequisite = { focus = KIN_wipper }
+    relative_position_id = KIN_wipper
+    completion_reward = { add_stability = 0.1 } }
+  focus = { id = KIN_bahnhof icon = GFX_goal_unknown x = 2 y = 1 cost = 5
+    prerequisite = { focus = KIN_wipper }
+    relative_position_id = KIN_wipper
+    completion_reward = { add_political_power = 75 } }
+  focus = { id = KIN_guenstedt_halten icon = GFX_goal_unknown x = 1 y = 2 cost = 6
+    prerequisite = { focus = KIN_obst focus = KIN_bahnhof }
+    relative_position_id = KIN_wipper
+    completion_reward = { GUE = { add_political_power = -25 } add_stability = 0.05 } }
+  focus = { id = KIN_obstkrieg icon = GFX_goal_unknown x = 1 y = 3 cost = 10
+    prerequisite = { focus = KIN_guenstedt_halten }
+    relative_position_id = KIN_wipper
+    completion_reward = { add_war_support = 0.15 } }
+}
+
+focus_tree = {
+  id = soe_tree
+  country = { factor = 0 modifier = { add = 10 tag = SOE } }
+  default = no
+
+  focus = { id = SOE_gewehr icon = GFX_goal_unknown x = 1 y = 0 cost = 5
+    completion_reward = { add_political_power = 75 } }
+  focus = { id = SOE_gross icon = GFX_goal_unknown x = 0 y = 1 cost = 6
+    prerequisite = { focus = SOE_gewehr }
+    relative_position_id = SOE_gewehr
+    completion_reward = { add_war_support = 0.1 } }
+  focus = { id = SOE_ortsteile icon = GFX_goal_unknown x = 2 y = 1 cost = 6
+    prerequisite = { focus = SOE_gewehr }
+    relative_position_id = SOE_gewehr
+    completion_reward = { add_stability = 0.1 } }
+  focus = { id = SOE_leubingen icon = GFX_goal_unknown x = 1 y = 2 cost = 8
+    prerequisite = { focus = SOE_gross focus = SOE_ortsteile }
+    relative_position_id = SOE_gewehr
+    completion_reward = { add_political_power = 100 } }
+  focus = { id = SOE_weissensee_druck icon = GFX_goal_unknown x = 1 y = 3 cost = 10
+    prerequisite = { focus = SOE_leubingen }
+    relative_position_id = SOE_gewehr
+    completion_reward = { add_war_support = 0.15 } }
+}
+
+focus_tree = {
+  id = ott_tree
+  country = { factor = 0 modifier = { add = 10 tag = OTT } }
+  default = no
+
+  focus = { id = OTT_dorfversammlung icon = GFX_goal_unknown x = 1 y = 0 cost = 5
+    completion_reward = { add_political_power = 50 } }
+  focus = { id = OTT_stammtisch icon = GFX_goal_unknown x = 0 y = 1 cost = 5
+    prerequisite = { focus = OTT_dorfversammlung }
+    relative_position_id = OTT_dorfversammlung
+    completion_reward = { add_war_support = 0.1 } }
+  focus = { id = OTT_unabhaengig icon = GFX_goal_unknown x = 2 y = 1 cost = 5
+    prerequisite = { focus = OTT_dorfversammlung }
+    relative_position_id = OTT_dorfversammlung
+    completion_reward = {
+      WSE = { end_puppet = OTT }
+      add_stability = 0.1
+    } }
+  focus = { id = OTT_koop_luis icon = GFX_goal_unknown x = -1 y = 2 cost = 5
+    prerequisite = { focus = OTT_stammtisch }
+    relative_position_id = OTT_dorfversammlung
+    completion_reward = { add_political_power = 75 } }
+  focus = { id = OTT_koop_lukas icon = GFX_goal_unknown x = 3 y = 2 cost = 5
+    prerequisite = { focus = OTT_unabhaengig }
+    relative_position_id = OTT_dorfversammlung
+    completion_reward = { add_war_support = 0.1 } }
+}
+
+focus_tree = {
+  id = gue_tree
+  country = { factor = 0 modifier = { add = 10 tag = GUE } }
+  default = no
+
+  focus = { id = GUE_dorfbrunnen icon = GFX_goal_unknown x = 1 y = 0 cost = 4
+    completion_reward = { add_political_power = 50 } }
+  focus = { id = GUE_ortschild icon = GFX_goal_unknown x = 1 y = 1 cost = 4
+    prerequisite = { focus = GUE_dorfbrunnen }
+    relative_position_id = GUE_dorfbrunnen
+    completion_reward = { add_stability = 0.1 } }
+  focus = { id = GUE_unabhaengig icon = GFX_goal_unknown x = 1 y = 2 cost = 4
+    prerequisite = { focus = GUE_ortschild }
+    relative_position_id = GUE_dorfbrunnen
+    completion_reward = {
+      KIN = { end_puppet = GUE }
+      add_war_support = 0.1
+    } }
+  focus = { id = GUE_kutzleben icon = GFX_goal_unknown x = 1 y = 3 cost = 6
+    prerequisite = { focus = GUE_unabhaengig }
+    relative_position_id = GUE_dorfbrunnen
+    completion_reward = { add_political_power = 75 } }
+}

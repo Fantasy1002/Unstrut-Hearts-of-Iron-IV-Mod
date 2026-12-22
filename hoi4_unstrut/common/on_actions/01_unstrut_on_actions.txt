@@ -1,0 +1,64 @@
+on_actions = {
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					FROM = { tag = OTT }
+					ROOT = { has_government = democratic }
+				}
+				ROOT = { country_event = { id = ott.20 days = 1 } }
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { tag = OTT is_ai = no }
+					FROM = { has_government = democratic }
+				}
+				FROM = { save_global_event_target_as = ott_dem_liberator }
+				ROOT = { country_event = { id = ott.21 } }
+			}
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					date > 2027.2.15
+					is_ai = yes
+					is_subject = no
+					has_war = no
+					NOT = { has_country_flag = unstrut_ai_war_cd }
+				}
+				random = {
+					chance = 28
+					random_neighbor_country = {
+						limit = {
+							NOT = { is_in_faction_with = ROOT }
+							NOT = { has_war_with = ROOT }
+							NOT = { is_subject_of = ROOT }
+						}
+						ROOT = {
+							set_country_flag = { flag = unstrut_ai_war_cd days = 90 }
+							create_wargoal = { type = annex_everything target = PREV }
+							if = {
+								limit = {
+									OR = {
+										has_government = fascism
+										has_government = communism
+										strength_ratio = { tag = PREV ratio > 0.75 }
+									}
+								}
+								declare_war_on = { target = PREV type = annex_everything }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

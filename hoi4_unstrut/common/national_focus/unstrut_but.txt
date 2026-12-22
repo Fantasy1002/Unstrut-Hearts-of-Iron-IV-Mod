@@ -1,0 +1,226 @@
+focus_tree = {
+	id = unstrut_focus_but
+	country = {
+		factor = 0
+		modifier = {
+			add = 20
+			tag = BUT
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+
+	# --- INDUSTRIE ---
+	focus = {
+		id = but_ind_1
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 2
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 75
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = but_ind_2
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = but_ind_1 }
+		x = 1
+		y = 1
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = but_ind_3
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = but_ind_1 }
+		x = 3
+		y = 1
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = but_ind_4
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = but_ind_2 focus = but_ind_3 }
+		x = 2
+		y = 2
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	# --- MILITAER & SIMSON ---
+	focus = {
+		id = but_mil_1
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 6
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_manpower = 1200
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = but_mil_2
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = but_mil_1 }
+		x = 5
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 400 producer = BUT }
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = but_mil_3
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = but_mil_1 }
+		x = 7
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 250 producer = BUT }
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = but_mil_4
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = but_mil_2 }
+		prerequisite = { focus = but_mil_3 }
+		x = 6
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 300 }
+			army_experience = 20
+		}
+	}
+
+	# --- POLITIK (4 PFADE) ---
+	focus = {
+		id = but_pol_dem_1
+		icon = GFX_goal_support_democracy
+		mutually_exclusive = { focus = but_pol_com_1 focus = but_pol_fas_1 focus = but_pol_mon_1 }
+		x = 10
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_popularity = { ideology = democratic popularity = 0.2 }
+			set_politics = { ruling_party = democratic elections_allowed = yes }
+		}
+	}
+	focus = {
+		id = but_pol_dem_2
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = but_pol_dem_1 }
+		x = 10
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = but_pol_com_1
+		icon = GFX_goal_support_communism
+		mutually_exclusive = { focus = but_pol_dem_1 focus = but_pol_fas_1 focus = but_pol_mon_1 }
+		x = 12
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.25 }
+			set_politics = { ruling_party = communism elections_allowed = no }
+		}
+	}
+	focus = {
+		id = but_pol_com_2
+		icon = GFX_goal_generic_soviet_construction
+		prerequisite = { focus = but_pol_com_1 }
+		x = 12
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_manpower = 1500
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = but_pol_fas_1
+		icon = GFX_goal_support_fascism
+		mutually_exclusive = { focus = but_pol_dem_1 focus = but_pol_com_1 focus = but_pol_mon_1 }
+		x = 14
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.25 }
+			set_politics = { ruling_party = fascism elections_allowed = no }
+		}
+	}
+	focus = {
+		id = but_pol_fas_2
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = but_pol_fas_1 }
+		x = 14
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_war_support = 0.15
+			add_manpower = 2000
+		}
+	}
+	focus = {
+		id = but_pol_mon_1
+		icon = GFX_goal_generic_propaganda
+		mutually_exclusive = { focus = but_pol_dem_1 focus = but_pol_com_1 focus = but_pol_fas_1 }
+		x = 16
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_popularity = { ideology = neutrality popularity = 0.25 }
+			set_politics = { ruling_party = neutrality elections_allowed = no }
+		}
+	}
+	focus = {
+		id = but_pol_mon_2
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = but_pol_mon_1 }
+		x = 16
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+	}
+}

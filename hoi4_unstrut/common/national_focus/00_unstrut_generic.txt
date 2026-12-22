@@ -1,0 +1,9 @@
+focus_tree = {
+id = unstrut_generic_tree
+
+country = {
+factor = 1
+}
+
+default = yes
+}

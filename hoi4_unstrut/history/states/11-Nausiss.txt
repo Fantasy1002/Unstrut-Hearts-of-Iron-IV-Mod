@@ -1,0 +1,15 @@
+state = {
+	id = 11
+	name = "STATE_11"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = WSE
+		add_core_of = WSE
+		victory_points = { 11 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 11 741 }
+}

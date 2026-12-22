@@ -1,0 +1,390 @@
+focus_tree = {
+	id = unstrut_focus_ott
+	country = {
+		factor = 0
+		modifier = {
+			add = 60
+			tag = OTT
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+
+	# === INDUSTRIE & HEIMAT (bleibt in allen Ideologien erhalten) ===
+	focus = {
+		id = ott_ind_bestandsaufnahme
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 3
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 60
+			237 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = ott_ind_esche
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = ott_ind_bestandsaufnahme }
+		x = 1
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_ideas = ott_esche_vertrag_spirit
+			country_event = { id = ott.1 days = 1 }
+		}
+	}
+	focus = {
+		id = ott_ind_mueller
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ott_ind_bestandsaufnahme }
+		x = 3
+		y = 1
+		cost = 5
+		completion_reward = {
+			237 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			add_ideas = ott_mueller_rationen_spirit
+		}
+	}
+	focus = {
+		id = ott_ind_familienplanung
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = ott_ind_bestandsaufnahme }
+		x = 5
+		y = 1
+		cost = 5
+		completion_reward = {
+			if = {
+				limit = { has_idea = ott_entvoelkerung_2027 }
+				swap_ideas = {
+					remove_idea = ott_entvoelkerung_2027
+					add_idea = ott_familienplanung_aktiv
+				}
+			}
+			else = {
+				add_ideas = ott_familienplanung_aktiv
+			}
+			add_manpower = 400
+		}
+	}
+	focus = {
+		id = ott_ind_zwiebelfabrik
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ott_ind_esche }
+		prerequisite = { focus = ott_ind_mueller }
+		prerequisite = { focus = ott_ind_familienplanung }
+		x = 3
+		y = 2
+		cost = 6
+		completion_reward = {
+			237 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_ideas = ott_zwiebel_export_spirit
+			country_event = { id = ott.2 days = 1 }
+		}
+	}
+	focus = {
+		id = ott_ind_wasserschloesschen
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = ott_ind_zwiebelfabrik }
+		x = 2
+		y = 3
+		cost = 5
+		completion_reward = {
+			237 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 237
+				}
+			}
+			add_ideas = ott_wasserschloesschen_kontrolle
+		}
+	}
+	focus = {
+		id = ott_ind_wasser_druckmittel
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = ott_ind_zwiebelfabrik }
+		x = 4
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_political_power = 75
+			if = {
+				limit = { country_exists = WSE }
+				add_opinion_modifier = { target = WSE modifier = medium_increase }
+			}
+			else = {
+				add_stability = 0.05
+			}
+		}
+	}
+	# Zusaetzliches Belarus-Werk (nur wenn kommunistisch / Max Neblung)
+	focus = {
+		id = ott_ind_belarus_werk
+		icon = GFX_goal_generic_soviet_construction
+		prerequisite = { focus = ott_ind_zwiebelfabrik }
+		available = { has_government = communism }
+		x = 3
+		y = 4
+		cost = 5
+		completion_reward = {
+			237 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_ideas = ott_belarus_werk_spirit
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 250 producer = OTT }
+			country_event = { id = ott.7 days = 1 }
+		}
+	}
+
+	# === MILITAER, TRAKTOR & LUFTSCHUTZ ===
+	focus = {
+		id = ott_mil_dorfwache
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 10
+		y = 0
+		cost = 4
+		completion_reward = {
+			add_manpower = 1000
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ott_mil_fendt
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = ott_mil_dorfwache }
+		x = 8
+		y = 1
+		cost = 4
+		completion_reward = {
+			add_ideas = ott_fendt_schwadron_spirit
+			add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 200 producer = OTT }
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 100 producer = OTT }
+		}
+	}
+	focus = {
+		id = ott_mil_helbe
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = ott_mil_dorfwache }
+		x = 10
+		y = 1
+		cost = 4
+		completion_reward = {
+			army_experience = 15
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 250 producer = OTT }
+		}
+	}
+	focus = {
+		id = ott_mil_bomber
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = ott_mil_dorfwache }
+		x = 12
+		y = 1
+		cost = 4
+		completion_reward = {
+			air_experience = 50
+			237 = {
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+			add_ideas = ott_bomber_wrack_spirit
+			country_event = { id = ott.3 days = 1 }
+		}
+	}
+	focus = {
+		id = ott_mil_arsenal
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = ott_mil_fendt }
+		prerequisite = { focus = ott_mil_helbe }
+		x = 10
+		y = 2
+		cost = 5
+		completion_reward = {
+			237 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 300 producer = OTT }
+			add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 150 }
+		}
+	}
+
+	# === UNABHAENGIGKEIT & 4 POLITIK-PFADE ===
+	focus = {
+		id = ott_pol_unabhaengigkeit
+		icon = GFX_goal_generic_demand_territory
+		x = 19
+		y = 0
+		cost = 2
+		completion_reward = {
+			if = {
+				limit = { is_subject_of = WSE }
+				WSE = {
+					end_puppet = OTT
+					country_event = { id = ott.10 days = 1 }
+				}
+			}
+			else_if = {
+				limit = { country_exists = WSE }
+				WSE = { country_event = { id = ott.10 days = 1 } }
+			}
+			add_political_power = 60
+			add_ideas = ott_souveraenitaet_spirit
+		}
+	}
+	focus = {
+		id = ott_pol_st_kilian
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = ott_pol_unabhaengigkeit }
+		x = 19
+		y = 1
+		cost = 3
+		completion_reward = {
+			add_political_power = 100
+			add_ideas = ott_st_kilian_tradition
+		}
+	}
+	# Neutral (Luis & Lukas Auswahl wie gewohnt)
+	focus = {
+		id = ott_pol_neutral_1
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = ott_pol_st_kilian }
+		mutually_exclusive = { focus = ott_pol_com_1 focus = ott_pol_fas_1 }
+		x = 15
+		y = 2
+		cost = 4
+		completion_reward = {
+			add_popularity = { ideology = neutrality popularity = 0.25 }
+			set_politics = { ruling_party = neutrality elections_allowed = no }
+			country_event = { id = ott.6 days = 1 }
+		}
+	}
+	focus = {
+		id = ott_pol_neutral_2
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ott_pol_neutral_1 }
+		x = 15
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_ideas = ott_altes_amt_weissensee
+			181 = { add_claim_by = OTT }
+			114 = { add_claim_by = OTT }
+			12  = { add_claim_by = OTT }
+		}
+	}
+	# Demokratisch NUR nach Befreiung/Annexion durch demokratischen Nachbarn (z.B. GRE/STR)
+	focus = {
+		id = ott_pol_dem_1
+		icon = GFX_goal_support_democracy
+		prerequisite = { focus = ott_pol_st_kilian }
+		available = { has_government = democratic }
+		x = 18
+		y = 2
+		cost = 4
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ott_pol_dem_2
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = ott_pol_dem_1 }
+		x = 18
+		y = 3
+		cost = 4
+		completion_reward = {
+			add_stability = 0.10
+			add_ideas = ott_familienplanung_aktiv
+		}
+	}
+	# Kommunismus: Max Neblung (Anfuehrer) + Bernhard (General) + Belarus-Werk in Industrie
+	focus = {
+		id = ott_pol_com_1
+		icon = GFX_goal_support_communism
+		prerequisite = { focus = ott_pol_st_kilian }
+		mutually_exclusive = { focus = ott_pol_neutral_1 focus = ott_pol_fas_1 }
+		x = 21
+		y = 2
+		cost = 4
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.40 }
+			set_politics = { ruling_party = communism elections_allowed = no }
+			promote_character = OTT_max_neblung
+			add_ideas = ott_rote_ernte_spirit
+			country_event = { id = ott.8 days = 1 }
+		}
+	}
+	focus = {
+		id = ott_pol_com_2
+		icon = GFX_goal_generic_soviet_construction
+		prerequisite = { focus = ott_pol_com_1 }
+		x = 21
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_manpower = 1800
+			add_war_support = 0.10
+			181 = { add_claim_by = OTT }
+			114 = { add_claim_by = OTT }
+		}
+	}
+	# Faschismus: Philip Rebling (Anfuehrer Ordnungsgarde) + Luis & Lukas mit mehr Macht
+	focus = {
+		id = ott_pol_fas_1
+		icon = GFX_goal_support_fascism
+		prerequisite = { focus = ott_pol_st_kilian }
+		mutually_exclusive = { focus = ott_pol_neutral_1 focus = ott_pol_com_1 }
+		x = 24
+		y = 2
+		cost = 4
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.40 }
+			set_politics = { ruling_party = fascism elections_allowed = no }
+			promote_character = OTT_philip_rebling
+			add_ideas = ott_ordnungsgarde_spirit
+			OTT_luis_buchwald = {
+				add_attack = 1
+				add_defense = 1
+				add_planning = 1
+				add_logistics = 1
+			}
+			OTT_lukas_beisker = {
+				add_attack = 1
+				add_defense = 1
+				add_planning = 1
+				add_logistics = 1
+			}
+		}
+	}
+	focus = {
+		id = ott_pol_fas_2
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		prerequisite = { focus = ott_pol_fas_1 }
+		x = 24
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_war_support = 0.20
+			add_manpower = 2500
+			add_ideas = ott_buchwald_beisker_vollmacht
+			OTT_luis_buchwald = { add_attack = 1 }
+			OTT_lukas_beisker = { add_attack = 1 }
+			181 = { add_claim_by = OTT }
+			12  = { add_claim_by = OTT }
+		}
+	}
+}

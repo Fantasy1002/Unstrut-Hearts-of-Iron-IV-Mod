@@ -1,0 +1,17 @@
+state = {
+	id = 380
+	name = "STATE_380"
+	manpower = 700
+	state_category = town
+	history = {
+		owner = WIE
+		add_core_of = WIE
+		victory_points = { 380 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = { 380 696 708 709 710 722 735 }
+}

@@ -1,0 +1,65 @@
+ott_wasserschloesschen_cat = {
+	ott_dec_unabhaengigkeit = {
+		icon = generic_independence
+		available = {
+			OR = {
+				is_subject_of = WSE
+				NOT = { has_idea = ott_souveraenitaet_spirit }
+			}
+		}
+		visible = {
+			OR = {
+				is_subject_of = WSE
+				NOT = { has_idea = ott_souveraenitaet_spirit }
+			}
+		}
+		fire_only_once = yes
+		cost = 15
+		days_remove = 7
+		remove_effect = {
+			if = {
+				limit = { is_subject_of = WSE }
+				WSE = {
+					end_puppet = OTT
+					country_event = { id = ott.10 days = 1 }
+				}
+			}
+			else_if = {
+				limit = { country_exists = WSE }
+				WSE = { country_event = { id = ott.10 days = 1 } }
+			}
+			add_ideas = ott_souveraenitaet_spirit
+		}
+	}
+	ott_wasserhahn_abdrehen = {
+		icon = generic_operation
+		available = {
+			has_completed_focus = ott_ind_wasserschloesschen
+			country_exists = WSE
+			NOT = { has_war_with = WSE }
+		}
+		visible = {
+			has_completed_focus = ott_ind_wasserschloesschen
+			country_exists = WSE
+		}
+		fire_only_once = yes
+		cost = 35
+		complete_effect = {
+			country_event = { id = ott.4 days = 1 }
+		}
+	}
+	ott_mueller_bratwurst_fest = {
+		icon = generic_consumer_goods
+		available = {
+			has_completed_focus = ott_ind_mueller
+		}
+		visible = {
+			has_completed_focus = ott_ind_mueller
+		}
+		days_re_enable = 180
+		cost = 25
+		complete_effect = {
+			add_timed_idea = { idea = ott_bratwurst_fest_spirit days = 120 }
+		}
+	}
+}

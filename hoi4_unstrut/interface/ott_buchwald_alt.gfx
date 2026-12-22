@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_ott_buchwald_2"
+		texturefile = "gfx/leaders/OTT/buchwald_2_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_buchwald_2_small"
+		texturefile = "gfx/leaders/OTT/buchwald_2_small.tga"
+	}
+}

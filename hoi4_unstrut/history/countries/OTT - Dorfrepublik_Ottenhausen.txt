@@ -1,0 +1,36 @@
+capital = 237
+
+# UNSTRUT_2027_BEGIN
+oob = "OTT_2027"
+set_technology = {
+	infantry_weapons = 1
+}
+# UNSTRUT_2027_END
+
+# OTT_CHARACTERS_BEGIN
+set_politics = {
+	ruling_party = neutrality
+	last_election = "2024.5.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 40
+	communism = 25
+	fascism = 25
+	democratic = 10
+}
+add_ideas = ott_entvoelkerung_2027
+recruit_character = OTT_luis_buchwald
+recruit_character = OTT_lukas_beisker
+recruit_character = OTT_max_neblung
+recruit_character = OTT_bernhard
+recruit_character = OTT_philip_rebling
+recruit_character = OTT_sven_urland
+recruit_character = OTT_jens_rebling
+recruit_character = OTT_dominik_spotta
+recruit_character = OTT_margit_rebling
+recruit_character = OTT_ralph_esche
+recruit_character = OTT_holger_mueller
+recruit_character = OTT_buergerrat
+# OTT_CHARACTERS_END

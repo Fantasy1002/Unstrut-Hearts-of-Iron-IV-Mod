@@ -1,0 +1,16 @@
+state = {
+	id = 193
+	name = "STATE_193"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = BFK
+		add_core_of = BFK
+		victory_points = { 193 1 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
+	}
+	provinces = { 193 638 654 }
+}

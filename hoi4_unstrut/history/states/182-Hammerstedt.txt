@@ -1,0 +1,15 @@
+state = {
+	id = 182
+	name = "STATE_182"
+	manpower = 300
+	state_category = rural
+	history = {
+		owner = WEI
+		add_core_of = WEI
+		victory_points = { 182 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 182 }
+}

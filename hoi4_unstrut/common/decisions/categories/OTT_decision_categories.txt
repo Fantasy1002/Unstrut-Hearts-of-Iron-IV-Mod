@@ -1,0 +1,5 @@
+ott_wasserschloesschen_cat = {
+	icon = generic_decision
+	allowed = { original_tag = OTT }
+	visible = { always = yes }
+}

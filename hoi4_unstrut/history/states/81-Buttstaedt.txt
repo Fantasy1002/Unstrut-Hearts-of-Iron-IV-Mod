@@ -1,0 +1,17 @@
+state = {
+	id = 81
+	name = "STATE_81"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = BUT
+		add_core_of = BUT
+		victory_points = { 81 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = { 81 }
+}

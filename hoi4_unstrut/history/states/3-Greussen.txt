@@ -1,0 +1,30 @@
+state = {
+
+	id = 3
+
+	name = "STATE_3"
+
+	manpower = 3000
+
+	state_category = city
+
+	history = {
+
+		owner = GRU
+
+		add_core_of = GRU
+
+		victory_points = { 3 5 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+
+	}
+
+	provinces = { 3 765 766 }
+
+}
+

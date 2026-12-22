@@ -1,0 +1,17 @@
+state = {
+	id = 154
+	name = "STATE_154"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = BLA
+		add_core_of = BLA
+		victory_points = { 154 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = { 154 807 823 }
+}

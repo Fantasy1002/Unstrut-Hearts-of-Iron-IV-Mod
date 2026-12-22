@@ -1,0 +1,30 @@
+state = {
+
+	id = 306
+
+	name = "STATE_306"
+
+	manpower = 3000
+
+	state_category = city
+
+	history = {
+
+		owner = GTH
+
+		add_core_of = GTH
+
+		victory_points = { 306 5 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+		}
+
+	}
+
+	provinces = { 306 993 }
+
+}
+

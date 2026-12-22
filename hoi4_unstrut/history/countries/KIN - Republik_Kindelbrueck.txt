@@ -1,0 +1,29 @@
+capital = 114
+
+1936.1.1 = {
+	KIN = { set_autonomy = { target = GUE autonomy_state = autonomy_puppet } }
+}
+
+# UNSTRUT_2027_BEGIN
+oob = "KIN_2027"
+set_technology = {
+	infantry_weapons = 1
+}
+set_politics = {
+	ruling_party = neutrality
+	last_election = "2024.5.26"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 30
+	communism = 15
+	fascism = 15
+	neutrality = 45
+}
+create_country_leader = {
+	name = "Roman Zachar"
+	ideology = despotism
+	traits = { }
+}
+# UNSTRUT_2027_END

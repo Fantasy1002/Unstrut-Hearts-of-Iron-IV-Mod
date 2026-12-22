@@ -1,0 +1,28 @@
+state = {
+
+	id = 270
+
+	name = "STATE_270"
+
+	manpower = 300
+
+	state_category = town
+
+	history = {
+
+		owner = RST
+
+		add_core_of = RST
+
+		victory_points = { 270 1 }
+
+		buildings = {
+			infrastructure = 3
+		}
+
+	}
+
+	provinces = { 270 756 757 }
+
+}
+

@@ -1,0 +1,16 @@
+state = {
+	id = 119
+	name = "STATE_119"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = KIN
+		add_core_of = KIN
+		victory_points = { 119 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = { 119 }
+}

@@ -1,0 +1,94 @@
+leader_traits = {
+	ott_komitee_vorsitz = {
+		random = no
+		stability_factor = 0.05
+		war_support_factor = 0.05
+		political_power_factor = 0.05
+	}
+	ott_agrar_vorsitz = {
+		random = no
+		monthly_population = 0.10
+		production_speed_industrial_complex_factor = 0.10
+		supply_consumption_factor = -0.10
+	}
+	ott_ordnungsgarde_fuehrer = {
+		random = no
+		war_support_factor = 0.15
+		army_org_factor = 0.08
+		training_time_factor = -0.15
+		conscription = 0.015
+	}
+	ott_traktor_kommandeur_leader = {
+		random = no
+		army_speed_factor = 0.10
+		supply_consumption_factor = -0.05
+		war_support_factor = 0.05
+	}
+	ott_traktor_kommandeur_chief = {
+		sprite = 5
+		random = no
+		army_speed_factor = 0.10
+		supply_consumption_factor = -0.10
+		command_cap = @tier2
+	}
+	ott_helbe_aufklaerer = {
+		sprite = 1
+		random = no
+		recon_factor = 0.15
+		army_defence_factor = 0.05
+		command_cap = @tier1
+	}
+	ott_baeckermeister = {
+		random = no
+		consumer_goods_factor = -0.08
+		supply_consumption_factor = -0.05
+		stability_factor = 0.05
+	}
+	ott_fleischermeister = {
+		random = no
+		supply_consumption_factor = -0.08
+		attrition = -0.05
+		stability_factor = 0.03
+	}
+	ott_dorf_nachrichtendienst = {
+		random = no
+		political_power_factor = 0.10
+		drift_defence_factor = 0.25
+		max_dig_in_factor = 0.10
+	}
+	ott_bau_agrarlogistik = {
+		random = no
+		production_speed_infrastructure_factor = 0.10
+		production_speed_industrial_complex_factor = 0.10
+		industry_repair_factor = 0.15
+	}
+	ott_familienplanung = {
+		random = no
+		monthly_population = 0.15
+		conscription = 0.005
+		stability_factor = 0.05
+	}
+	ott_esche_concern_trait = {
+		random = no
+		consumer_goods_factor = -0.06
+		production_speed_industrial_complex_factor = 0.05
+		supply_consumption_factor = -0.05
+	}
+	ott_mueller_concern_trait = {
+		random = no
+		supply_consumption_factor = -0.08
+		attrition = -0.05
+		army_org_factor = 0.03
+	}
+	ott_zwiebel_concern_trait = {
+		random = no
+		consumer_goods_factor = -0.08
+		production_factory_max_efficiency_factor = 0.05
+	}
+	ott_belarus_concern_trait = {
+		random = no
+		army_speed_factor = 0.05
+		production_speed_arms_factory_factor = 0.10
+		industrial_capacity_factory = 0.05
+	}
+}

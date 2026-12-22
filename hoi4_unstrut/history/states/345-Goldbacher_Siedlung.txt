@@ -1,0 +1,30 @@
+state = {
+
+	id = 345
+
+	name = "STATE_345"
+
+	manpower = 700
+
+	state_category = town
+
+	history = {
+
+		owner = GTH
+
+		add_core_of = GTH
+
+		victory_points = { 345 1 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+
+	}
+
+	provinces = { 345 984 }
+
+}
+

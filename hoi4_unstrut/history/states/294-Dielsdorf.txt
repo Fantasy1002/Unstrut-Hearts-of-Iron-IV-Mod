@@ -1,0 +1,15 @@
+state = {
+	id = 294
+	name = "STATE_294"
+	manpower = 300
+	state_category = rural
+	history = {
+		owner = KOE
+		add_core_of = KOE
+		victory_points = { 294 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 294 874 }
+}

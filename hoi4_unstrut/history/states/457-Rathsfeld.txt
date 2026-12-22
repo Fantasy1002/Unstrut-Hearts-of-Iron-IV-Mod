@@ -1,0 +1,15 @@
+state = {
+	id = 457
+	name = "STATE_457"
+	manpower = 100
+	state_category = rural
+	history = {
+		owner = BFK
+		add_core_of = BFK
+		victory_points = { 457 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 457 548 563 564 581 599 }
+}

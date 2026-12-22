@@ -1,0 +1,5 @@
+unstrut_koalitionen_kriege_cat = {
+	icon = generic_military_operation
+	allowed = { always = yes }
+	visible = { always = yes }
+}

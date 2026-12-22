@@ -1,0 +1,205 @@
+add_namespace = ott
+
+country_event = {
+	id = ott.1
+	title = ott.1.t
+	desc = ott.1.d
+	is_triggered_only = yes
+	option = {
+		name = ott.1.a
+		add_stability = 0.03
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = ott.2
+	title = ott.2.t
+	desc = ott.2.d
+	is_triggered_only = yes
+	option = {
+		name = ott.2.a
+		add_political_power = 50
+	}
+	option = {
+		name = ott.2.b
+		add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 150 producer = OTT }
+	}
+}
+
+country_event = {
+	id = ott.3
+	title = ott.3.t
+	desc = ott.3.d
+	is_triggered_only = yes
+	option = {
+		name = ott.3.a
+		add_stability = 0.05
+	}
+	option = {
+		name = ott.3.b
+		add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 120 producer = OTT }
+	}
+}
+
+country_event = {
+	id = ott.4
+	title = ott.4.t
+	desc = ott.4.d
+	is_triggered_only = yes
+	option = {
+		name = ott.4.a
+		add_political_power = 40
+		if = {
+			limit = { country_exists = WSE }
+			WSE = { country_event = { id = ott.5 days = 1 } }
+		}
+	}
+	option = {
+		name = ott.4.b
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = ott.5
+	title = ott.5.t
+	desc = ott.5.d
+	is_triggered_only = yes
+	option = {
+		name = ott.5.a
+		add_stability = -0.05
+		add_political_power = -40
+	}
+	option = {
+		name = ott.5.b
+		add_war_support = 0.05
+		OTT = { add_opinion_modifier = { target = WSE modifier = medium_decrease } }
+	}
+}
+
+country_event = {
+	id = ott.6
+	title = ott.6.t
+	desc = ott.6.d
+	is_triggered_only = yes
+	option = {
+		name = ott.6.a
+		add_stability = 0.05
+		set_cosmetic_tag = OTT_buchwald_alt
+		OTT_luis_buchwald = {
+			set_portraits = {
+				civilian = {
+					large = "GFX_portrait_ott_buchwald_2"
+					small = "GFX_portrait_ott_buchwald_2_small"
+				}
+				army = {
+					large = "GFX_portrait_ott_buchwald_2"
+					small = "GFX_portrait_ott_buchwald_2_small"
+				}
+			}
+		}
+	}
+	option = {
+		name = ott.6.b
+		OTT_lukas_beisker = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = despotism
+					expire = "2050.1.1.1"
+					traits = { ott_traktor_kommandeur_leader }
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ott.7
+	title = ott.7.t
+	desc = ott.7.d
+	is_triggered_only = yes
+	option = {
+		name = ott.7.a
+		add_stability = 0.05
+		army_experience = 20
+	}
+}
+
+country_event = {
+	id = ott.8
+	title = ott.8.t
+	desc = ott.8.d
+	is_triggered_only = yes
+	option = {
+		name = ott.8.a
+		add_war_support = 0.05
+		add_manpower = 500
+	}
+}
+
+country_event = {
+	id = ott.10
+	title = ott.10.t
+	desc = ott.10.d
+	is_triggered_only = yes
+	option = {
+		name = ott.10.a
+		ai_chance = { factor = 45 }
+		add_opinion_modifier = { target = OTT modifier = medium_decrease }
+	}
+	option = {
+		name = ott.10.b
+		ai_chance = { factor = 55 }
+		create_wargoal = {
+			type = annex_everything
+			target = OTT
+		}
+	}
+}
+
+country_event = {
+	id = ott.20
+	title = ott.20.t
+	desc = ott.20.d
+	is_triggered_only = yes
+	option = {
+		name = ott.20.a
+		ai_chance = { factor = 85 }
+		release_puppet = OTT
+		OTT = {
+			set_politics = { ruling_party = democratic elections_allowed = yes }
+			add_popularity = { ideology = democratic popularity = 0.60 }
+			promote_character = OTT_buergerrat
+		}
+	}
+	option = {
+		name = ott.20.b
+		ai_chance = { factor = 15 }
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = ott.21
+	title = ott.21.t
+	desc = ott.21.d
+	is_triggered_only = yes
+	option = {
+		name = ott.21.a
+		event_target:ott_dem_liberator = {
+			white_peace = OTT
+			puppet = OTT
+		}
+		set_politics = { ruling_party = democratic elections_allowed = yes }
+		add_popularity = { ideology = democratic popularity = 0.60 }
+		promote_character = OTT_buergerrat
+		clear_global_event_target = ott_dem_liberator
+	}
+	option = {
+		name = ott.21.b
+		add_war_support = 0.10
+		clear_global_event_target = ott_dem_liberator
+	}
+}

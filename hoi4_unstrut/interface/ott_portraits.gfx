@@ -1,0 +1,82 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_ott_buchwald"
+		texturefile = "gfx/leaders/OTT/buchwald_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_buchwald_small"
+		texturefile = "gfx/leaders/OTT/buchwald_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_beisker"
+		texturefile = "gfx/leaders/OTT/beisker_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_beisker_small"
+		texturefile = "gfx/leaders/OTT/beisker_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_urland"
+		texturefile = "gfx/leaders/OTT/urland_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_urland_small"
+		texturefile = "gfx/leaders/OTT/urland_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_jrebling"
+		texturefile = "gfx/leaders/OTT/jrebling_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_jrebling_small"
+		texturefile = "gfx/leaders/OTT/jrebling_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_spotta"
+		texturefile = "gfx/leaders/OTT/spotta_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_spotta_small"
+		texturefile = "gfx/leaders/OTT/spotta_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_mrebling"
+		texturefile = "gfx/leaders/OTT/mrebling_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_mrebling_small"
+		texturefile = "gfx/leaders/OTT/mrebling_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_esche"
+		texturefile = "gfx/leaders/OTT/esche_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_esche_small"
+		texturefile = "gfx/leaders/OTT/esche_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_neblung"
+		texturefile = "gfx/leaders/OTT/neblung_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_neblung_small"
+		texturefile = "gfx/leaders/OTT/neblung_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_bernhard"
+		texturefile = "gfx/leaders/OTT/bernhard_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_bernhard_small"
+		texturefile = "gfx/leaders/OTT/bernhard_small.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_prebling"
+		texturefile = "gfx/leaders/OTT/prebling_large.tga"
+	}
+	spriteType = {
+		name = "GFX_portrait_ott_prebling_small"
+		texturefile = "gfx/leaders/OTT/prebling_small.tga"
+	}
+}

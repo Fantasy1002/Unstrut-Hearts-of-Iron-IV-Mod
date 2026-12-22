@@ -1,0 +1,190 @@
+ideas = {
+	country = {
+		ott_entvoelkerung_2027 = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				monthly_population = -0.10
+				conscription_factor = -0.10
+			}
+		}
+		ott_familienplanung_aktiv = {
+			picture = generic_manpower_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				conscription = 0.01
+				stability_factor = 0.05
+			}
+		}
+		ott_esche_vertrag_spirit = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.06
+				supply_consumption_factor = -0.05
+				stability_factor = 0.05
+			}
+		}
+		ott_mueller_rationen_spirit = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.08
+				army_org_factor = 0.05
+				attrition = -0.05
+			}
+		}
+		ott_zwiebel_export_spirit = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.08
+				local_resources_factor = 0.10
+				trade_opinion_factor = 0.25
+			}
+		}
+		ott_belarus_werk_spirit = {
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+				army_speed_factor = 0.10
+				supply_consumption_factor = -0.05
+			}
+		}
+		ott_rote_ernte_spirit = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				monthly_population = 0.10
+				army_core_defence_factor = 0.10
+			}
+		}
+		ott_ordnungsgarde_spirit = {
+			picture = generic_infantry_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10
+				army_org_factor = 0.10
+				conscription = 0.02
+				justify_war_goal_time = -0.50
+			}
+		}
+		ott_buchwald_beisker_vollmacht = {
+			picture = generic_fortify_the_borders
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				max_command_power = 50
+				command_power_gain_mult = 0.25
+				army_speed_factor = 0.10
+				breakthrough_factor = 0.10
+			}
+		}
+		ott_souveraenitaet_spirit = {
+			picture = generic_manpower_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				war_support_factor = 0.10
+				justify_war_goal_time = -0.50
+			}
+		}
+		ott_wasserschloesschen_kontrolle = {
+			picture = generic_fortify_the_borders
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.10
+				max_dig_in = 2
+			}
+		}
+		ott_fendt_schwadron_spirit = {
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.10
+				supply_consumption_factor = -0.05
+			}
+		}
+		ott_bomber_wrack_spirit = {
+			picture = generic_air_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				static_anti_air_damage_factor = 0.15
+				production_speed_anti_air_building_factor = 0.20
+			}
+		}
+		ott_st_kilian_tradition = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		ott_altes_amt_weissensee = {
+			picture = generic_fortify_the_borders
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.50
+				political_power_factor = 0.10
+			}
+		}
+		ott_bratwurst_fest_spirit = {
+			picture = generic_manpower_bonus
+			allowed = { original_tag = OTT }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+	}
+
+	industrial_concern = {
+		ott_baeckerei_esche_concern = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_esche }
+			cost = 75
+			traits = { ott_esche_concern_trait }
+		}
+		ott_fleischerei_mueller_concern = {
+			picture = generic_goods_red_bonus
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_mueller }
+			cost = 75
+			traits = { ott_mueller_concern_trait }
+		}
+		ott_zwiebelfabrik_concern = {
+			picture = generic_agrarian_society
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_zwiebelfabrik }
+			cost = 75
+			traits = { ott_zwiebel_concern_trait }
+		}
+		ott_belarus_werk_concern = {
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_belarus_werk }
+			cost = 75
+			traits = { ott_belarus_concern_trait }
+		}
+	}
+}

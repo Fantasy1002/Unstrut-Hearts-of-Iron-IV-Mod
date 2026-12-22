@@ -1,0 +1,15 @@
+state = {
+	id = 422
+	name = "STATE_422"
+	manpower = 300
+	state_category = rural
+	history = {
+		owner = GEB
+		add_core_of = GEB
+		victory_points = { 422 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 422 947 960 }
+}

@@ -1,0 +1,6 @@
+supply_area = {
+	id = 29
+	name = "SUPPLYAREA_29"
+	value = 5
+	states = { 4 78 105 116 136 151 159 169 192 238 301 303 }
+}

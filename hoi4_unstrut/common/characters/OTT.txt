@@ -1,0 +1,197 @@
+characters = {
+	OTT_luis_buchwald = {
+		name = OTT_luis_buchwald
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_buchwald" small = "GFX_portrait_ott_buchwald_small" }
+			army = { large = "GFX_portrait_ott_buchwald" small = "GFX_portrait_ott_buchwald_small" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2050.1.1.1"
+			traits = { ott_komitee_vorsitz }
+		}
+		field_marshal = {
+			traits = { brilliant_strategist offensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	OTT_lukas_beisker = {
+		name = OTT_lukas_beisker
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_beisker" small = "GFX_portrait_ott_beisker_small" }
+			army = { large = "GFX_portrait_ott_beisker" small = "GFX_portrait_ott_beisker_small" }
+		}
+		corps_commander = {
+			traits = { armor_officer panzer_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = OTT_lukas_beisker_army_chief
+			allowed = { original_tag = OTT }
+			cost = 75
+			traits = { ott_traktor_kommandeur_chief }
+		}
+	}
+
+	OTT_max_neblung = {
+		name = OTT_max_neblung
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_neblung" small = "GFX_portrait_ott_neblung_small" }
+			army = { large = "GFX_portrait_ott_neblung" small = "GFX_portrait_ott_neblung_small" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2050.1.1.1"
+			traits = { ott_agrar_vorsitz }
+		}
+	}
+
+	OTT_bernhard = {
+		name = OTT_bernhard
+		portraits = {
+			army = { large = "GFX_portrait_ott_bernhard" small = "GFX_portrait_ott_bernhard_small" }
+		}
+		corps_commander = {
+			visible = { has_government = communism }
+			traits = { old_guard infantry_leader }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+
+	OTT_philip_rebling = {
+		name = OTT_philip_rebling
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_prebling" small = "GFX_portrait_ott_prebling_small" }
+			army = { large = "GFX_portrait_ott_prebling" small = "GFX_portrait_ott_prebling_small" }
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "2050.1.1.1"
+			traits = { ott_ordnungsgarde_fuehrer }
+		}
+	}
+
+	OTT_sven_urland = {
+		name = OTT_sven_urland
+		portraits = {
+			army = { large = "GFX_portrait_ott_urland" small = "GFX_portrait_ott_urland_small" }
+		}
+		corps_commander = {
+			traits = { trait_engineer ranger }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			ledger = army
+			idea_token = OTT_sven_urland_hc
+			allowed = { original_tag = OTT }
+			cost = 75
+			traits = { ott_helbe_aufklaerer }
+		}
+	}
+
+	OTT_jens_rebling = {
+		name = OTT_jens_rebling
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_jrebling" small = "GFX_portrait_ott_jrebling_small" }
+			army = { large = "GFX_portrait_ott_jrebling" small = "GFX_portrait_ott_jrebling_small" }
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OTT_jens_rebling_advisor
+			allowed = { original_tag = OTT }
+			cost = 75
+			traits = { ott_bau_agrarlogistik }
+		}
+	}
+
+	OTT_dominik_spotta = {
+		name = OTT_dominik_spotta
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_spotta" small = "GFX_portrait_ott_spotta_small" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OTT_dominik_spotta_advisor
+			allowed = { original_tag = OTT }
+			cost = 75
+			traits = { ott_dorf_nachrichtendienst }
+		}
+	}
+
+	OTT_margit_rebling = {
+		name = OTT_margit_rebling
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_mrebling" small = "GFX_portrait_ott_mrebling_small" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OTT_margit_rebling_advisor
+			allowed = { original_tag = OTT }
+			cost = 75
+			traits = { ott_familienplanung }
+		}
+	}
+
+	OTT_ralph_esche = {
+		name = OTT_ralph_esche
+		portraits = {
+			civilian = { large = "GFX_portrait_ott_esche" small = "GFX_portrait_ott_esche_small" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = OTT_ralph_esche_advisor
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_esche }
+			cost = 75
+			traits = { ott_baeckermeister }
+		}
+	}
+
+	OTT_holger_mueller = {
+		name = OTT_holger_mueller
+		advisor = {
+			slot = political_advisor
+			idea_token = OTT_holger_mueller_advisor
+			allowed = { original_tag = OTT }
+			available = { has_completed_focus = ott_ind_mueller }
+			cost = 75
+			traits = { ott_fleischermeister }
+		}
+	}
+
+	# Demokratischer Rat (nur nach Befreiung/Annexion durch demokratischen Nachbarn wie GRE/STR)
+	OTT_buergerrat = {
+		name = OTT_buergerrat
+		country_leader = {
+			ideology = conservatism
+			expire = "2050.1.1.1"
+		}
+	}
+}

@@ -1,0 +1,15 @@
+state = {
+	id = 133
+	name = "STATE_133"
+	manpower = 300
+	state_category = town
+	history = {
+		owner = GRO
+		add_core_of = GRO
+		victory_points = { 133 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 133 740 }
+}

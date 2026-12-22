@@ -1,0 +1,15 @@
+state = {
+	id = 301
+	name = "STATE_301"
+	manpower = 300
+	state_category = rural
+	history = {
+		owner = STR
+		add_core_of = STR
+		victory_points = { 301 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 301 777 784 }
+}

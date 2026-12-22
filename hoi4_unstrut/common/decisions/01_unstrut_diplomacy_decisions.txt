@@ -1,0 +1,121 @@
+unstrut_koalitionen_kriege_cat = {
+	unstrut_grenzstreit_erklaeren = {
+		icon = generic_prepare_civil_war
+		target_trigger = {
+			FROM = {
+				is_neighbor_of = ROOT
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { has_war_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+			}
+		}
+		visible = {
+			is_subject = no
+			FROM = { exists = yes }
+		}
+		available = {
+			is_subject = no
+			NOT = { has_wargoal_against = FROM }
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = { factor = 0 has_war = yes }
+			modifier = { factor = 0 date < 2027.2.15 }
+			modifier = { factor = 2 has_government = fascism }
+			modifier = { factor = 1.5 has_government = communism }
+		}
+		cost = 15
+		days_remove = 7
+		days_re_enable = 14
+		remove_effect = {
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+		}
+	}
+
+	unstrut_coalition_com = {
+		icon = generic_communism
+		visible = { has_government = communism is_in_faction = no is_subject = no }
+		available = { has_government = communism is_in_faction = no is_subject = no }
+		cost = 25
+		ai_will_do = { factor = 25 }
+		complete_effect = {
+			if = {
+				limit = { any_other_country = { has_country_flag = unstrut_com_faction_leader is_faction_leader = yes } }
+				random_other_country = {
+					limit = { has_country_flag = unstrut_com_faction_leader is_faction_leader = yes }
+					add_to_faction = ROOT
+				}
+			}
+			else = {
+				create_faction = unstrut_faction_com_name
+				set_country_flag = unstrut_com_faction_leader
+			}
+		}
+	}
+
+	unstrut_coalition_fas = {
+		icon = generic_fascism
+		visible = { has_government = fascism is_in_faction = no is_subject = no }
+		available = { has_government = fascism is_in_faction = no is_subject = no }
+		cost = 25
+		ai_will_do = { factor = 25 }
+		complete_effect = {
+			if = {
+				limit = { any_other_country = { has_country_flag = unstrut_fas_faction_leader is_faction_leader = yes } }
+				random_other_country = {
+					limit = { has_country_flag = unstrut_fas_faction_leader is_faction_leader = yes }
+					add_to_faction = ROOT
+				}
+			}
+			else = {
+				create_faction = unstrut_faction_fas_name
+				set_country_flag = unstrut_fas_faction_leader
+			}
+		}
+	}
+
+	unstrut_coalition_dem = {
+		icon = generic_democracy
+		visible = { has_government = democratic is_in_faction = no is_subject = no }
+		available = { has_government = democratic is_in_faction = no is_subject = no }
+		cost = 25
+		ai_will_do = { factor = 20 }
+		complete_effect = {
+			if = {
+				limit = { any_other_country = { has_country_flag = unstrut_dem_faction_leader is_faction_leader = yes } }
+				random_other_country = {
+					limit = { has_country_flag = unstrut_dem_faction_leader is_faction_leader = yes }
+					add_to_faction = ROOT
+				}
+			}
+			else = {
+				create_faction = unstrut_faction_dem_name
+				set_country_flag = unstrut_dem_faction_leader
+			}
+		}
+	}
+
+	unstrut_coalition_neu = {
+		icon = generic_nationalism
+		visible = { has_government = neutrality is_in_faction = no is_subject = no }
+		available = { has_government = neutrality is_in_faction = no is_subject = no }
+		cost = 25
+		ai_will_do = { factor = 15 }
+		complete_effect = {
+			if = {
+				limit = { any_other_country = { has_country_flag = unstrut_neu_faction_leader is_faction_leader = yes } }
+				random_other_country = {
+					limit = { has_country_flag = unstrut_neu_faction_leader is_faction_leader = yes }
+					add_to_faction = ROOT
+				}
+			}
+			else = {
+				create_faction = unstrut_faction_neu_name
+				set_country_flag = unstrut_neu_faction_leader
+			}
+		}
+	}
+}

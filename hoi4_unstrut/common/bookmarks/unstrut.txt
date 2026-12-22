@@ -1,0 +1,35 @@
+bookmarks = {
+	bookmark = {
+		name = "UNSTRUT_BOOKMARK_NAME"
+		desc = "UNSTRUT_BOOKMARK_DESC"
+		date = 2027.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "WSE"
+		default = yes
+		WSE = {
+			history = "WSE_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		KIN = {
+			history = "KIN_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		SOE = {
+			history = "SOE_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		OTT = {
+			history = "OTT_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		GUE = {
+			history = "GUE_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+	}
+}

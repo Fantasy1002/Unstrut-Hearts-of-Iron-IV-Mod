@@ -1,0 +1,17 @@
+state = {
+	id = 4
+	name = "STATE_4"
+	manpower = 3000
+	state_category = city
+	history = {
+		owner = STR
+		add_core_of = STR
+		victory_points = { 4 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = { 4 798 811 }
+}
